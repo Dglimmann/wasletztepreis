@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "538170335878",
+    "project_id": "wasletztepreis-a5930",
+    "storage_bucket": "wasletztepreis-a5930.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:538170335878:android:72d36664c46dd66502e707",
+        "android_client_info": {
+          "package_name": "com.example.wasletztepreis_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdlW7QfnBhWd6uZvWztEGyFlZ86-vZW8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
